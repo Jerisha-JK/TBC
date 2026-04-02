@@ -1,0 +1,103 @@
+/* ===============================
+   UNIQUE TIMELINE DESIGN
+================================ */
+.franchise-why {
+  padding: 80px 40px;
+  background: #f8fafc;
+}
+
+/* HEADER */
+.why-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.why-header h2 {
+  font-size: 36px;
+  color: #020617;
+  margin-bottom: 10px;
+}
+
+.why-header p {
+  color: #64748b;
+}
+
+/* TIMELINE */
+.why-timeline {
+  position: relative;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* VERTICAL LINE */
+.why-timeline::before {
+  content: "";
+  position: absolute;
+  left: 30px;
+  top: 0;
+  width: 3px;
+  height: 100%;
+  background: #e2e8f0;
+}
+
+/* ITEM */
+.timeline-item {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+/* ICON */
+.timeline-icon {
+  width: 60px;
+  height: 60px;
+  background: #ff4d4d;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  flex-shrink: 0;
+  z-index: 1;
+}
+
+/* CONTENT */
+.timeline-content {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #e2e8f0;
+  flex: 1;
+  transition: 0.3s;
+}
+
+.timeline-content h3 {
+  margin-bottom: 8px;
+  color: #020617;
+}
+
+.timeline-content p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* HOVER EFFECT */
+.timeline-content:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  .why-timeline::before {
+    left: 20px;
+  }
+
+  .timeline-icon {
+    width: 45px;
+    height: 45px;
+    font-size: 18px;
+  }
+}

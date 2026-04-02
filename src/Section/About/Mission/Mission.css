@@ -1,0 +1,247 @@
+/* ================================
+   MISSION & VISION SECTION
+================================ */
+
+.mission-section {
+  padding: 20px 10px;
+  background: linear-gradient(to bottom, #f8fafc, #eef2f7);
+}
+
+.mission-container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.mission-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.mission-badge {
+  color: #f43f5e;
+  font-weight: 600;
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.mission-main-title {
+  font-size: 34px;
+  color: #0f172a;
+  margin-top: 10px;
+}
+
+/* ================================
+   GRID
+================================ */
+
+.mission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+
+/* ================================
+   CARD BASE
+================================ */
+
+.purpose-card {
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 20px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: visible;
+}
+
+/* GLOW EFFECT */
+.purpose-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 20px;
+  background: linear-gradient(120deg, transparent, rgba(244,63,94,0.15), transparent);
+  opacity: 0;
+  transition: 0.4s;
+}
+
+/* HOVER EFFECT */
+.purpose-card:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.purpose-card:hover::before {
+  opacity: 1;
+}
+
+/* ICON */
+.purpose-icon {
+  font-size: 42px;
+  margin-bottom: 20px;
+}
+
+/* TITLE */
+.purpose-card h3 {
+  font-size: 22px;
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+/* TEXT */
+.purpose-card p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+  color: #475569;
+}
+
+/* ================================
+   MISSION LIST
+================================ */
+
+.purpose-list {
+  list-style: none;
+  padding: 0;
+}
+
+.purpose-list li {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #475569;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.purpose-list li::before {
+  content: "✓";
+  color: #f43f5e;
+  font-weight: bold;
+}
+
+/* ================================
+   VISION CARD (SPECIAL)
+================================ */
+
+.vision-card {
+  background: linear-gradient(135deg, #ffffff, #f1f5ff);
+  border-bottom: 5px solid #f43f5e;
+}
+
+/* QUOTE */
+.vision-quote {
+  margin-top: 20px;
+  font-style: italic;
+  font-weight: 500;
+  color: #1e293b;
+  border-left: 3px solid #f43f5e;
+  padding-left: 15px;
+}
+
+.purpose-icon {
+  font-size: 38px;
+  color: #f43f5e;
+  margin-bottom: 15px;
+  display: inline-flex;
+}
+/* ================================
+   RESPONSIVE
+================================ */
+/* 
+@media (max-width: 850px) {
+  .mission-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .purpose-card {
+    padding: 30px;
+  }
+
+  .mission-main-title {
+    font-size: 26px;
+  }
+} */
+
+/* ================================
+   TABLET (≤ 992px)
+================================ */
+@media (max-width: 992px) {
+
+  .mission-grid {
+    grid-template-columns: 1fr 1fr; /* keep 2 cards */
+    gap: 20px;
+  }
+
+  .purpose-card {
+    padding: 30px;
+  }
+
+  .mission-main-title {
+    font-size: 28px;
+  }
+
+  .purpose-card h3 {
+    font-size: 20px;
+  }
+
+  .purpose-card p {
+    font-size: 14px;
+  }
+}
+
+/* ================================
+   MOBILE (≤ 600px)
+================================ */
+@media (max-width: 600px) {
+
+  .mission-section {
+    padding: 40px 15px;
+  }
+
+  .mission-header {
+    margin-bottom: 30px;
+  }
+
+  .mission-main-title {
+    font-size: 22px;
+  }
+
+  /* 🔥 Keep BOTH cards in SAME ROW */
+  .mission-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 7px;
+  }
+
+  .purpose-card {
+    padding: 18px;
+    border-radius: 14px;
+  }
+
+  .purpose-icon {
+    font-size: 28px;
+    margin-bottom: 10px;
+  }
+
+  .purpose-card h3 {
+    font-size: 16px;
+    margin-bottom: 8px;
+  }
+
+  .purpose-card p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .purpose-list li {
+    font-size: 11px;
+    gap: 6px;
+  }
+
+  .vision-quote {
+    font-size: 12px;
+    margin-top: 10px;
+  }
+}

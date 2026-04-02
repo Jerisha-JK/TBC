@@ -1,0 +1,326 @@
+.contact-page {
+  background: #f4f6fb;
+  overflow-x: hidden;
+}
+
+/* HERO */
+.contact-hero {
+  background: linear-gradient(135deg, darkblue, #000);
+  color: white;
+  text-align: center;
+  padding: 80px 20px 140px;
+}
+
+.contact-hero h3 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contact-hero p {
+  color: #ddd;
+  font-size: 16px;
+}
+
+/* FLOATING CARDS */
+/* FLOATING CARDS - 3 PER ROW ALWAYS */
+/* FLOATING CARDS */
+.contact-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* equal width */
+  gap: 25px;
+  margin-top: -60px;
+  padding: 15px;
+}
+
+/* CARD */
+.card {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+  border-top: 3px solid red;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  transition: all 0.25s ease;
+  width: 100%; /* ensure equal width */
+}
+
+/* HOVER */
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ICON */
+.icon-box {
+  width: 38px;
+  height: 38px;
+  background: darkblue;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.card:hover .icon-box {
+  background: red;
+  transform: scale(1.05);
+}
+
+/* TEXT */
+.card h3 {
+  font-size: 23px;
+  font-weight: 800;
+  color: #111827;
+  margin-bottom: 4px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #6b7280;
+  line-height: 1.4;
+}
+
+/* ICON */
+/* .icon-box {
+  width: 55px;
+  height: 55px;
+  background: darkblue;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  margin: 0 auto 12px;
+  font-size: 20px;
+  transition: 0.3s;
+} */
+/* 
+.card:hover .icon-box {
+  background: red;
+  transform: scale(1.1);
+} */
+
+/* MAIN SECTION */
+.contact-main {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 20px;
+  padding: 70px 40px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* MAP */
+
+
+/* BRAND PANEL */
+.brand-panel {
+  width: 100%;
+  padding: 60px 30px;
+  border-radius: 16px;
+  background: #ffffff;
+  text-align: center;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+  border-top: 4px solid #1e3a8a;
+}
+
+.brand-panel h2 {
+  font-size: 26px;
+  color: #1e3a8a;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: #ef4444;
+  margin: 15px auto;
+  border-radius: 2px;
+}
+
+.brand-line {
+  font-size: 16px;
+  font-weight: 500;
+  color: #111827;
+}
+
+.brand-desc {
+  font-size: 14px;
+  color: #6b7280;
+  margin: 20px 0;
+}
+
+/* VALUES */
+.brand-values {
+  display: flex;
+  justify-content: space-around;
+  gap: 15px;
+  margin-top: 20px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.value h4 {
+  color: #1e3a8a;
+  font-size: 14px;
+}
+
+.value p {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+/* FORM */
+.form-box {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.form-box h3 {
+  color: darkblue;
+  margin-bottom: 20px;
+}
+
+/* INPUT */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  background: none;
+  font-size: 14px;
+}
+
+.input-group label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  color: #777;
+  font-size: 14px;
+  transition: 0.3s;
+  background: white;
+  padding: 0 5px;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: darkblue;
+}
+
+/* BUTTON */
+.form-box button {
+  width: fit-content;
+  padding: 12px;
+  border: none;
+  background: darkblue;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.form-box button:hover {
+  background: red;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+/* TABLET */
+@media (max-width: 992px) {
+  .contact-main {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-values {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+.contact-cards {
+    grid-template-columns: repeat(2, 1fr); /* still 2 equal */
+    gap: 22px;
+  }
+
+.card{
+    padding:8px
+  }
+
+}
+
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .contact-hero {
+    /* padding: 60px 65px 60px; */
+    margin-bottom: 0px;
+  }
+
+  .contact-hero h3 {
+    font-size: 2px;
+  }
+
+  .contact-hero p {
+    font-size: 14px;
+  }
+
+  .card {
+   padding: 6px;
+  }
+
+  .contact-main {
+    padding: 50px 20px;
+  }
+
+  .brand-panel {
+    padding: 40px 20px;
+  }
+
+  .form-box {
+    padding: 20px;
+  }
+.contact-cards {
+    grid-template-columns: repeat(2, 1fr); /* keep side-by-side */
+    gap: 10px;
+  }
+
+  .card {
+    padding: 14px;
+  }
+    
+
+
+  
+
+  .card h4 {
+    font-size: 12px;
+  }
+
+  .card p {
+    font-size: 10px;
+  }
+
+ 
+  .icon-box {
+    width: 34px;
+    height: 34px;
+    font-size: 12px;
+  }
+}

@@ -1,0 +1,153 @@
+/* ===============================
+   CORE SECTION (LIGHT THEME)
+================================ */
+.core-section {
+  padding: 80px 40px;
+  background: #ffffff;
+  text-align: center;
+}
+
+/* HEADER */
+.core-header h2 {
+  font-size: 36px;
+  color: #020617;
+  margin-bottom: 10px;
+}
+
+.core-header p {
+  color: #64748b;
+  max-width: 600px;
+  margin: 0 auto 50px;
+  line-height: 1.6;
+}
+
+/* GRID */
+.core-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+/* CARD */
+.core-card {
+  background: #f8fafc;
+  padding: 30px 20px;
+  border-radius: 12px;
+  transition: 0.3s;
+  border: 1px solid #e2e8f0;
+}
+
+/* ICON */
+.core-icon {
+  font-size: 30px;
+  color: #ff4d4d;
+  margin-bottom: 15px;
+}
+
+/* TITLE */
+.core-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  color: #020617;
+}
+
+/* TEXT */
+.core-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* HOVER */
+.core-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+/* RESPONSIVE */
+/* ================================
+   TABLET (≤ 992px)
+================================ */
+@media (max-width: 992px) {
+
+  .core-section {
+    padding: 60px 25px;
+  }
+
+  .core-grid {
+    grid-template-columns: repeat(2, 1fr); /* 2 per row */
+    gap: 20px;
+  }
+
+  .core-header h2 {
+    font-size: 30px;
+  }
+
+  .core-header p {
+    font-size: 15px;
+  }
+
+  .core-card {
+    padding: 25px 18px;
+  }
+}
+
+/* ================================
+   MOBILE (≤ 600px)
+================================ */
+@media (max-width: 600px) {
+
+  .core-section {
+    padding: 50px 15px;
+  }
+
+  .core-header h2 {
+    font-size: 24px;
+  }
+
+  .core-header p {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+
+  /* 🔥 Keep clean layout (2 per row) */
+  .core-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+  }
+
+  .core-card {
+    padding: 18px 12px;
+    border-radius: 10px;
+  }
+
+  .core-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  border-color: #ff4d4d;
+}
+
+  .core-icon {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .core-card h3 {
+    font-size: 15px;
+  }
+
+  .core-card p {
+    font-size: 12px;
+  }
+}
+
+/* ================================
+   EXTRA SMALL (≤ 400px)
+================================ */
+@media (max-width: 400px) {
+
+  /* Optional: switch to 1 per row for very small screens */
+  .core-grid {
+    grid-template-columns: 1fr;
+  }
+}

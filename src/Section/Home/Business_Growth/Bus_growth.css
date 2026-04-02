@@ -1,0 +1,228 @@
+/* ================================
+   GROWTH SECTION
+================================ */
+.growth-section {
+  padding: 100px 80px;
+  background: #0b0f1a; /* Dark theme to match hero */
+  color: #fff;
+}
+
+/* Container */
+.growth-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ================================
+   LEFT CONTENT
+================================ */
+.growth-left {
+  flex: 1;
+  animation: fadeInLeft 1s ease forwards;
+}
+
+.growth-left h2 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.growth-left p {
+  font-size: 17px;
+  color: #ccc;
+  line-height: 1.7;
+  margin-bottom: 30px;
+}
+
+/* Points */
+.growth-points {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Each Point */
+.point {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 18px 20px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.point h4 {
+  font-size: 18px;
+  margin-bottom: 6px;
+  color: #ff4d4d;
+}
+
+.point p {
+  font-size: 15px;
+  color: #bbb;
+}
+
+/* Hover effect */
+.point:hover {
+  transform: translateY(-5px);
+  background: rgba(255, 77, 77, 0.08);
+  border-color: #ff4d4d;
+}
+
+/* ================================
+   RIGHT IMAGE
+================================ */
+.growth-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  animation: fadeInRight 1s ease forwards;
+}
+
+.growth-right img {
+ 
+  padding-top:60px ;
+  width: 100%;
+  height:auto;
+  border-radius: 10px;
+  /* box-shadow: 0 10px 40px rgba(0,0,0,0.5); */
+  transition: 0.4s ease;
+}
+
+/* Image hover */
+.growth-right img:hover {
+  transform: scale(1.00);
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+@keyframes fadeInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(60px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* ================================
+   RESPONSIVE
+================================ */
+
+/* ================================
+   TABLET (≤ 992px)
+================================ */
+@media (max-width: 992px) {
+
+  .growth-section {
+    padding: 70px 40px;
+  }
+
+  .growth-container {
+    flex-direction: column; /* stack */
+    gap: 40px;
+    text-align: center;
+  }
+
+  .growth-left h2 {
+    font-size: 34px;
+  }
+
+  .growth-left p {
+    font-size: 16px;
+  }
+
+  /* points center */
+  .growth-points {
+    align-items: center;
+  }
+
+  .point {
+    width: 100%;
+    max-width: 500px;
+    text-align: left;
+  }
+
+  /* image */
+  .growth-right img {
+    width: 30%;
+    height:auto;
+    padding-top: 20px;
+  }
+}
+
+/* ================================
+   MOBILE (≤ 600px)
+================================ */
+@media (max-width: 600px) {
+
+  .growth-section {
+    padding: 50px 20px;
+  }
+
+  .growth-left h2 {
+    font-size: 26px;
+  }
+
+  .growth-left p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  /* points */
+  .growth-points {
+    gap: 15px;
+  }
+
+  .point {
+    padding: 14px;
+    border-radius: 8px;
+  }
+
+  .point h4 {
+    font-size: 16px;
+  }
+
+  .point p {
+    font-size: 13px;
+  }
+
+  /* image */
+  .growth-right img {
+    width: 100%;
+    height: auto;
+    padding-top: 10px;
+  }
+}
+
+/* ================================
+   EXTRA SMALL (≤ 400px)
+================================ */
+@media (max-width: 400px) {
+
+  .growth-left h2 {
+    font-size: 22px;
+  }
+
+  .point {
+    text-align: center;
+  }
+}

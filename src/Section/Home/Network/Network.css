@@ -1,0 +1,227 @@
+/* ===============================
+   NETWORKING SECTION
+================================ */
+
+.network-section {
+  padding: 100px 20px;
+  background: #ffffff;
+}
+
+.network-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+/* IMAGE */
+.network-left {
+  flex: 1;
+}
+
+.network-left img {
+  width: 75%;
+  /* border-radius: 12px; */
+  /* box-shadow: 0 10px 30px rgba(0,0,0,0.1); */
+}
+
+/* CONTENT */
+.network-right {
+  flex: 1;
+}
+
+.network-right h2 {
+  font-size: 36px;
+  color:darkblue;
+  margin-bottom: 20px;
+}
+
+.network-right p {
+  color: #475569;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* CARDS */
+.network-points {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.network-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  background: #f8fafc;
+  border-left:4px solid lightcoral;
+  padding: 15px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.network-card:hover {
+  transform: translateY(-5px);
+}
+
+/* ICON */
+.icon {
+  font-size: 24px;
+  color:lightcoral;
+  margin-top: 5px;
+}
+
+/* TEXT */
+.network-card h4 {
+  font-size: 18px;
+  color: #1e293b;
+  margin-bottom: 5px;
+}
+
+.network-card p {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* BUTTON */
+.network-btn {
+  background:red;
+  color: white;
+  padding: 12px 28px;
+  border: none;
+  margin: 40px ;
+  
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.network-btn:hover {
+  background: white;
+  color: red;
+  border:solid red;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+/* ================================
+   TABLET (≤ 992px)
+================================ */
+@media (max-width: 992px) {
+
+  .network-section {
+    padding: 70px 25px;
+  }
+
+  .network-container {
+    flex-direction: column; /* stack */
+    gap: 40px;
+    text-align: center;
+  }
+
+  .network-left img {
+    width: 70%;
+    margin: auto;
+  }
+
+  .network-right h2 {
+    font-size: 30px;
+  }
+
+  .network-right p {
+    font-size: 15px;
+  }
+
+  /* cards alignment */
+  .network-card {
+    text-align: left;
+  }
+
+  /* button center */
+  .network-btn {
+    margin: 30px auto 0;
+    display: block;
+  }
+}
+
+/* ================================
+   MOBILE (≤ 600px)
+================================ */
+@media (max-width: 600px) {
+
+  .network-section {
+    padding: 50px 15px;
+  }
+
+  .network-left img {
+    width: 45%;
+    height:auto ;
+  }
+
+  .network-right h2 {
+    font-size: 24px;
+  }
+
+  .network-right p {
+    font-size: 14px;
+    margin-bottom: 20px;
+  }
+
+  /* cards */
+  .network-points {
+    gap: 12px;
+  }
+
+  .network-card {
+    padding: 12px;
+    gap: 10px;
+    border-radius: 8px;
+  }
+
+  .network-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+  .icon {
+    font-size: 20px;
+  }
+
+  .network-card h4 {
+    font-size: 15px;
+  }
+
+  .network-card p {
+    font-size: 12px;
+  }
+
+  /* button */
+  .network-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 14px;
+  }
+}
+
+/* ================================
+   EXTRA SMALL (≤ 400px)
+================================ */
+@media (max-width: 400px) {
+
+  .network-right h2 {
+    font-size: 20px;
+  }
+
+  .network-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .icon {
+    margin-top: 0;
+  }
+}

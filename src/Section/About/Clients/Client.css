@@ -1,0 +1,198 @@
+/* SECTION */
+.client-section {
+  padding: 60px 20px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+/* HEADER */
+.client-title {
+  font-size: 32px;
+  color: #020617;
+  margin-bottom: 10px;
+}
+
+.client-subtitle {
+  color: #64748b;
+  font-size: 15px;
+  margin-bottom: 30px;
+}
+
+/* GLASS CARD */
+.tbc-glass-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+ 
+  margin: 30px auto;
+  padding: 30px 40px;
+  border-radius: 20px;
+  width: fit-content;
+
+  background: rgba(255, 255, 255, 0.25);
+  -webkit-backdrop-filter: blur(18px);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.4);
+
+  transition: all 0.4s ease;
+}
+
+.tbc-glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow:
+    0 12px 40px rgba(0, 0, 0, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 0.6);
+}
+
+/* STATS */
+.stat-item {
+  width: 200px;
+  padding: 0 30px;
+  position: relative; /* IMPORTANT */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-number {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ff4d4d;
+}
+
+.stat-label {
+  font-size: 14px;
+  color: #64748b;
+}
+
+/* PERFECT CENTERED SEPARATOR */
+.stat-item:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+
+  width: 1.5px;
+  height: 60px;
+
+  background: linear-gradient(
+    to bottom,
+    transparent,
+    #cbd5f5,
+    transparent
+  );
+}
+
+/* ================= SLIDER ================= */
+
+.slider {
+  display: flex;
+  align-items: center;
+  position: relative;
+  margin: 30px 0;
+}
+
+/* TRACK */
+.slide-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 30px;
+  padding: 10px 0;
+
+  -webkit-scrollbar-width: none;
+  scrollbar-width: none;
+
+  -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+}
+
+.slide-track::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.slide {
+  border-left: 2px solid darkblue;
+  min-width: 150px;
+  height: 100px;
+  flex-shrink: 0;
+
+  background: white;
+  border-radius: 10px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 10px;
+
+  box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease;
+}
+
+.slide:hover {
+  transform: scale(1.05);
+}
+
+.slide img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+/* ARROWS */
+.arrow-btn {
+  background: white;
+  border: none;
+  font-size: 18px;
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 50%;
+
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  z-index: 2;
+
+  transition: all 0.3s ease;
+}
+
+.arrow-btn:hover {
+  background: #f1f5f9;
+  transform: scale(1.1);
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media (max-width: 768px) {
+  .slide {
+    min-width: 120px;
+    height: 70px;
+  }
+
+  .slide-track {
+    gap: 20px;
+  }
+
+  .tbc-glass-card {
+    flex-direction: row;
+    padding: 20px;
+  }
+
+  .stat-item {
+    width: 120px;
+    padding: 0 15px;
+  }
+
+  .stat-item:not(:last-child)::after {
+    height: 40px;
+  }
+}

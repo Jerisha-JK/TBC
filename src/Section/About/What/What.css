@@ -1,0 +1,252 @@
+/* ===============================
+   TBC SECTION (PREMIUM UI)
+================================ */
+
+.tbc-section {
+  
+  height: 100vh;
+  background: url("../../../assets/ab_bg2.jpg") center/cover no-repeat;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  align-items: center;
+  padding: 0 80px;
+  
+}
+
+.tbc-container {
+ max-width: 100%;
+ width: 100%;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+/* ===============================
+   LEFT CONTENT
+================================ */
+
+.tbc-content {
+  animation: fadeLeft 1s ease forwards;
+ 
+}
+
+.tbc-badge {
+  display: inline-block;
+  
+  color: #f43f5e;
+  padding: 10px;
+  border-radius: 20px;
+  font-size: 29px;
+  font-weight: 700;
+  margin-bottom: 20px;
+  align-self: flex-start;
+}
+
+.tbc-title {
+  font-size: 36px;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+.tbc-description {
+  color: #0f172a;
+  line-height: 1.7;
+  margin-bottom: 50px;
+}
+
+/* FEATURES GRID */
+.tbc-features-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.tbc-feature-item {
+  display: flex;
+  gap: 15px;
+  border-left: 2px solid #ff4d4d;
+  align-items: flex-start;
+  background: #fff;
+  padding: 18px;
+  border-radius: 12px;
+  
+  transition: 0.3s;
+}
+
+.tbc-feature-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.06);
+}
+
+/* ICON */
+.feature-icon {
+  font-size: 24px;
+  color: #f43f5e;
+}
+
+/* CTA BUTTON */
+.tbc-cta {
+  padding: 14px 28px;
+  background: #f43f5e;
+  color: #fff;
+  border: none;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.tbc-cta:hover {
+  background: #e11d48;
+  transform: translateY(-2px);
+}
+
+/* ===============================
+   RIGHT VISUAL
+================================ */
+
+.tbc-visual {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeRight 1s ease forwards;
+}
+
+/* IMAGE */
+.tbc-visual img {
+  width: 100%;
+  max-width: 620px;
+  border-radius: 20px;
+  z-index: 2;
+}
+
+/* GLASS CARD */
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+/* ================================
+   TABLET (≤ 992px)
+================================ */
+@media (max-width: 992px) {
+
+  .tbc-container {
+   display: flex;
+   flex-direction: column-reverse;
+    gap: 20px;
+    text-align: center;
+    margin-top: 70px;
+  }
+
+  .tbc-content {
+    order: 1;
+  }
+
+  .tbc-visual {
+    order: 2;
+  }
+
+  .tbc-title {
+    font-size: 30px;
+  }
+
+  .tbc-description {
+    font-size: 15px;
+  }
+
+  /* Features center but keep clean layout */
+  .tbc-feature-item {
+    text-align: left;
+  }
+
+  /* FIX overflow from glass card */
+  .tbc-glass-card {
+    position: static;
+    margin-top: 20px;
+    justify-content: center;
+  }
+
+  .abstract-shape {
+    display: none; /* prevent overflow */
+  }
+
+  .tbc-visual img {
+    width: 700px;
+    height: 300px;
+  }
+}
+
+
+/* ================================
+   MOBILE (≤ 600px)
+================================ */
+/* ================= MOBILE PERFECT LAYOUT ================= */
+@media (max-width: 600px) {
+
+  .tbc-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+ 
+
+  .tbc-features-grid{
+    display: none;
+  }
+
+
+  /* IMAGE ON TOP */
+  .tbc-visual {
+    order: 2;
+    flex-direction: column;
+  }
+
+  .tbc-visual img {
+    width: 100%;
+    max-width: 320px;
+    margin: auto;
+  }
+
+  /* STATS CARD BELOW IMAGE */
+  .tbc-glass-card {
+    position: static; /* remove absolute */
+    margin-top: 20px;
+    width: 100%;
+    max-width: auto;
+    justify-content: space-between;
+    padding: 10px;
+  }
+
+  /* STAT ITEMS */
+  .stat-item {
+    flex: 1;
+  }
+
+  .stat-number {
+    font-size: 13px;
+  }
+
+  .stat-label {
+    font-size: 11px;
+  }
+
+  /* DIVIDER FIX */
+  .stat-divider {
+    height: 30px;
+  }
+
+  /* CONTENT BELOW */
+  .tbc-content {
+    order: 2;
+  }
+
+  /* REMOVE OVERFLOW ELEMENT */
+  .abstract-shape {
+    display: none;
+  }
+}

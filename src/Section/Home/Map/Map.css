@@ -1,0 +1,57 @@
+/* ===============================
+   LIGHT MAP SECTION
+================================ */
+.map-section {
+  padding: 50px 20px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+/* HEADER */
+.map-header h2 {
+  font-size: 32px;
+  color: #020617;
+  margin-bottom: 10px;
+}
+
+.map-header p {
+  color: #64748b;
+  margin-bottom: 30px;
+  font-size: 15px;
+}
+
+/* MAP */
+.map-wrapper {
+  width: 100%;
+  height: auto;
+}
+
+.map-wrapper{
+  width: 100%;
+  height: auto;
+  
+}
+
+.map-frame {
+  width: 100%;
+  height: 400px;   /* ✅ Proper height */
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .map-section {
+    padding: 60px 20px;
+  }
+
+  .map-header h2 {
+    font-size: 28px;
+  }
+
+  .map-wrapper iframe {
+    height: 300px;
+    width: 100%;
+  }
+}

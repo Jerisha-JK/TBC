@@ -1,0 +1,68 @@
+/* ===============================
+   FAQ SPLIT LAYOUT
+================================ */
+
+.faq-section {
+  padding: 100px 20px;
+  background: #f8fafc;
+}
+
+.faq-wrapper {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+ 
+  gap: 50px;
+}
+
+/* LEFT */
+.faq-left h2 {
+  font-size: 32px;
+  margin-bottom: 10px;
+}
+
+.faq-left p {
+  color: #64748b;
+
+}
+
+/* RIGHT */
+.faq-item {
+  background: #fff;
+  margin: 15px;
+  border-radius: 10px;
+  border: 1px solid #eee;
+  
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 20px;
+  cursor: pointer;
+}
+
+.faq-question span{
+  color:#ff4d4d;
+  font-weight: bold;
+  font-size: larger;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow-x: hidden;
+  transition: 0.3s ease;
+  padding:2px 10px 0px;
+}
+
+.faq-item.active .faq-answer {
+  max-height: fit-content;
+  padding-top: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .faq-wrapper {
+    grid-template-columns: 1fr;
+  }
+}

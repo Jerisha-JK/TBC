@@ -1,0 +1,76 @@
+/* ===============================
+   NEWSLETTER SECTION
+================================ */
+
+.newsletter {
+  padding: 60px 20px;
+  background: lightcoral;
+  color: white;
+}
+
+.newsletter-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+/* TEXT */
+.newsletter-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: darkblue;
+}
+
+.newsletter-text p {
+  font-size: 14px;
+  opacity: 0.9;
+  color: gainsboro;
+}
+
+/* FORM */
+.newsletter-form {
+  display: flex;
+  background: white;
+  border-radius: 8px;
+ 
+}
+
+.newsletter-form input {
+  border: none;
+  padding: 12px 15px;
+  outline: none;
+  width: 250px;
+  font-size: 14px;
+}
+
+.newsletter-form button {
+  background: #0f172a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.newsletter-form button:hover {
+  background: #020617;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .newsletter-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .newsletter-form {
+    width: 100%;
+  }
+
+  .newsletter-form input {
+    width: 100%;
+  }
+}

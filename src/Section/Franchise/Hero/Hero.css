@@ -1,0 +1,192 @@
+/* ===============================
+   FRANCHISE HERO SECTION (PRO)
+================================ */
+.franchise-hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 100px 60px;
+  background: 
+    linear-gradient(rgba(2, 6, 23, 0.75), rgba(2, 6, 23, 0.9)),
+    url("../../../assets/Fhero.jpg") center/cover no-repeat;
+  background-size: cover;  
+  color: #fff;
+  overflow: visible;
+}
+
+/* SUBTLE GLOW EFFECT */
+.franchise-overlay {
+  position: absolute;
+  width: 600px;
+  height: 600px;
+  background: radial-gradient(circle, #ff4d4d, transparent 70%);
+  filter: blur(120px);
+  opacity: 0.2;
+  top: 5%;
+  left: 5%;
+}
+
+/* CONTAINER */
+.franchise-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  width: 100%;
+  max-width: 1300px;
+  margin: auto;
+  z-index: 2;
+}
+
+/* LEFT CONTENT */
+.franchise-left {
+  flex: 1;
+}
+
+.franchise-left h1 {
+  font-size: 52px;
+  line-height: 1.15;
+  font-weight: 700;
+  margin-bottom: 20px;
+  letter-spacing: -0.5px;
+}
+
+.franchise-left h1 span {
+  background: linear-gradient(90deg, #ff4d4d, #ff8080);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.franchise-left p {
+  color: #cbd5e1;
+  margin-bottom: 35px;
+  max-width: 520px;
+  line-height: 1.7;
+  font-size: 16px;
+}
+
+/* BUTTONS */
+.franchise-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+/* PRIMARY BUTTON */
+.primary-btn {
+  padding: 14px 28px;
+  background: linear-gradient(135deg, #ff4d4d, #ff1a1a);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.primary-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(255, 77, 77, 0.4);
+}
+
+/* SECONDARY BUTTON */
+.secondary-btn {
+  padding: 14px 28px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.05);
+  color: white;
+  border-radius: 10px;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.secondary-btn:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.6);
+}
+
+/* RIGHT SIDE */
+.franchise-right {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* GLASS CARD */
+.franchise-card {
+  background: rgba(255,255,255,0.06);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(20px);
+  padding: 35px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.12);
+  max-width: 360px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4);
+}
+
+/* CARD TITLE */
+.franchise-card h3 {
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: 600;
+}
+
+/* LIST */
+.franchise-card ul {
+  list-style: none;
+  padding: 0;
+}
+
+.franchise-card li {
+  margin-bottom: 12px;
+  color: #e2e8f0;
+  font-size: 15px;
+  position: relative;
+  padding-left: 22px;
+}
+
+/* CUSTOM CHECK ICON */
+.franchise-card li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #ff4d4d;
+  font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .franchise-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .franchise-left h1 {
+    font-size: 38px;
+  }
+
+  .franchise-buttons {
+    justify-content: center;
+  }
+
+  .franchise-card {
+    margin-top: 30px;
+  }
+}
+
+@media (max-width: 500px) {
+  .franchise-hero {
+    padding: 80px 20px;
+  }
+
+  .franchise-left h1 {
+    font-size: 30px;
+  }
+
+  .franchise-left p {
+    font-size: 14px;
+  }
+}
